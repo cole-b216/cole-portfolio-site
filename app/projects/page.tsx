@@ -1,10 +1,11 @@
-import { me } from "@/data/portfolio";
+import Projects from "@/components/Projects";
+import { me, projects, categories } from "@/data/portfolio";
 
-export default function Projects() {
+export default function ProjectsPage() {
   return (
     <>
     <h1>Welcome to My Projects</h1>
-    <p>Under construction 👷</p>
+    <Projects projects={projects} categories={categories} />
     </>
   );
 }

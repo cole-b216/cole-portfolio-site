@@ -15,3 +15,25 @@ body {
   box-sizing: border-box;
   margin: 0;
 }
+.project {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+}
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 1.5rem;
+  padding-left: 0.75rem;
+}
+.folder {
+  background: #22223B;
+  border-top: 3px solid #9A8C98;
+  padding: 0 1.25rem;
+  --muted: #C9ADA7;
+  --line: #4A4E69;
+}
