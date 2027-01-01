@@ -50,9 +50,29 @@ const project = (
 
 
 export const projects: Project[] = [
-    project("Lighting", 
+    project("Lighting + Level Design", 
         "Veil-Sur", 
         "Game Development", 
         "Programmer + Technical Art", 
-        "A 3D horror-survival game with dynamic lighting and atmospheric effects.")
-]
+        "A 3D horror-survival game with dynamic lighting and atmospheric effects."),
+    project("Gameplay Development",
+        "Cumulo-Climb", 
+        "Game Development",
+        "Gameplay Programmer", 
+        "A 2D infinite platformer game with unique clouds and challenging hazards."),
+    project("Chrome Extension Development",
+        "SpinBoxd",
+        "Web Development",
+        "Solo Frontend Developer",
+        "A Chrome extension that works as your Movie Night tool."),
+    project("Software Development",
+        "Digitial Sticker Software",
+        "Software Development",
+        "Developer",
+        "A Java application for cutting and managing digital content with sorting algorithms."),
+    project("School Website",
+        "Cornell Bowers CIS Redesign",
+        "Web Development",
+        "Software Engineering Team",
+        "A redesign of the Cornell Bowers CIS website in association with Primacy agency to improve user experience and accessibility."),
+];
