@@ -1,17 +1,111 @@
-@import "tailwindcss";
-
+.media {
+  position: relative;
+  overflow: hidden;
+}
+.media img {
+  object-fit: cover;
+}
 :root {
   --background: #4a4e69;
   --foreground: #f2e9e4;
   --muted: #9a8c98;
   --line: #4a4e69;
 }
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.8;
 }
-* {
-  box-sizing: border-box;
-  margin: 0;
+main,
+nav{
+  max-width: 68rem;
+  margin: auto;
+  padding: 1rem 1.25rem;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+nav span {
+  display: flex;
+  gap: 1rem;
+}
+a {
+  color: inherit;
+}
+nav a:hover,
+h1 {
+  color: #dee2ff;
+}
+:focus-visible {
+  outline: 3px solid #dee2ff;
+  outline-offset: 3px;
+}
+.intro {
+  font-size: 1.4rem;
+  max-width: 44rem;
+  margin: 2rem 0;
+}
+.project {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+}
+.media {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 1.5rem;
+  padding-left: 0.75rem;
+}
+.tabs button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  padding: 0.5rem 1.75rem 0.4rem 1.25rem;
+  background: #22223B;
+  color: #F2E9E4;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 100%, 0 100%);
+}
+.tabs button[aria-pressed="true"] {
+  background: #22223B;
+  color: #fff;
+  font-weight: 700;
+}
+.folder {
+  background: #22223B;
+  border-top: 3px solid #9A8C98;
+  padding: 0 1.25rem;
+  --muted: #C9ADA7;
+  --line: #4A4E69;
+}
+.folder .project:first-child {
+  border-top: 0;
+}
+.empty {
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--line);
+  color: var(--muted);
+}
+h3 {
+  font-size: 2rem;
 }
