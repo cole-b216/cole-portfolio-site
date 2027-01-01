@@ -1,0 +1,1 @@
+export type Category = "Game Development" | "Web Development" | "Software Development";
