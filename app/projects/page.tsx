@@ -1,3 +1,5 @@
+import { me } from "@/data/portfolio";
+
 export default function Projects() {
   return (
     <>
