@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { Category, Project } from "@/lib/types";
+import Media from "./Media";
 
 type ProjectProps = { projects: Project[]; categories: Category[] };
 
@@ -26,6 +27,7 @@ export default function Projects({ projects, categories }: ProjectProps) {
                     .filter((p) => filter === "All" || p.category === filter)
                     .map((p) => (
                         <article key={p.slug} className="project">
+                            <Media src={p.media} alt={p.title} />
                             <div>
                                 <h3>
                                     <Link href={`/work/${p.slug}`}>{p.title}</Link>
