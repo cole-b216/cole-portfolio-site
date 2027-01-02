@@ -47,7 +47,7 @@ a {
 h1,
 h2,
 h3,
-nav {
+nav{
   font-family: var(--pixel), monospace;
 }
 h1 {
@@ -121,6 +121,13 @@ dt {
 .media img {
   object-fit: cover;
 }
+.project .media img,
+.detail .media img,
+.project video.media,
+.detail video.media {
+  object-fit: scale-down;
+}
+
 .empty {
   display: grid;
   place-items: center;
