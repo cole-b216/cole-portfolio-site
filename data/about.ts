@@ -1,5 +1,5 @@
 export const about = {
-    headline: "I'm a Computer Scientist student at Cornell who builds games and software.",
+    headline: "I'm a Computer Science student at Cornell who builds games and software.",
     paragraphs: [
         "I love experimenting with creative experiences and building interactive projects.",
         "Recently, I've been working on Veil-Sur: a 3D game where I got to work on environmental programming.",
@@ -20,5 +20,5 @@ export const about = {
         { title: "Deadlock", image: "/games/deadlock.jpg" },
         { title: "Hades", image: "/games/hades.jpg" },
     ], // Favorites / Games in rotation
-    formEndpoint: "" // From formspree.io, omitting the full URL for security reasons (but not too important if I forget one commit)
+    formEndpoint: "https://formspree.io/f/xeakwjnk" // From formspree.io, used for the contact form
 }
