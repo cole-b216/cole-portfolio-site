@@ -18,7 +18,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className={font.className}>
         <nav>
-          <Link href="/projects">{me.name}</Link>
+          <Link href="/">{me.name}</Link>
           <span>
             <NavLinks />
           </span>
