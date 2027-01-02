@@ -1,4 +1,4 @@
-/* Palette + Main Styling*/
+/* Palette + Main Styling */
 :root {
   --bg: #4a4e69;
   --fg: #f2e9e4;
@@ -20,14 +20,16 @@ body {
   line-height: 1.6;
 }
 main,
-nav {
+nav,
+footer {
   width: 100%;
   max-width: 68rem;
   margin: auto;
   padding: 1rem 1.25rem;
 }
 nav,
-nav span {
+nav span,
+.row {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
@@ -41,6 +43,12 @@ a {
 :focus-visible {
   outline: 3px solid var(--fg);
   outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+nav {
+  font-family: var(--pixel), monospace;
 }
 h1 {
   font-size: clamp(2.5rem, 7vw, 5rem);
@@ -125,6 +133,14 @@ dt {
   gap: 0.5rem;
   margin: 1rem 0;
 }
+.detail > * {
+  margin-bottom: 1.5rem;
+}
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1.5rem;
+}
 
 /* About */
 .split {
@@ -142,7 +158,12 @@ dt {
 }
 .portrait .media,
 .slides .media {
-  aspect-ratio: 4/5;
+  aspect-ratio: 4 / 5;
+}
+.portrait {
+  width: 100%;
+  max-width: 22rem;
+  justify-self: center;
 }
 .slides {
   position: sticky;
@@ -151,6 +172,10 @@ dt {
   flex-wrap: wrap;
   gap: 0.5rem;
 }
+.slides .media img {
+  object-fit: contain;
+}
+
 .timeline {
   list-style: none;
   padding: 0;
@@ -175,14 +200,6 @@ dt {
 .four .media {
   aspect-ratio: 2 / 3;
 }
-.recents {
-  display: flex;
-  gap: 1.5rem;
-  align-items: start;
-}
-iframe {
-  border: 0;
-}
 
 /* Contact */
 .contact {
@@ -203,4 +220,19 @@ iframe {
   background: var(--bg);
   border: 2px solid var(--line);
   padding: 0.5rem;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 4rem;
+  padding-block: 3rem;
+  border-top: 3px solid var(--line);
+}
+.row {
+  justify-content: center;
+  gap: 2rem;
 }

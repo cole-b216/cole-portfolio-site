@@ -10,6 +10,7 @@ export const me = {
     subtitle: "Creative / Entertainment Engineer",
     intro: "I build gameplay systems, technical lighting and creative tools. Looking for 2027 internships!",
     email: "cb935@cornell.edu",
+    resume: "/resume.pdf", 
     links: {
         github: "https://github.com/cole-b216",
         linkedin: "https://www.linkedin.com/in/cole-bowman",

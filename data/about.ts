@@ -13,7 +13,7 @@ export const about = {
         Honors: "QuestBridge Scholar, US Presidential Scholar, Cornell Tradition Fellowship",
     },
     photo: "/photos/me.jpg",
-    slides: ["/photos/dga.jpg", "/photos/bowers.jpg", "/photos/game_jam.jpg"], // Rotating slideshow images
+    slides: ["/photos/dga.jpg", "/photos/bowers_card.jpg", "/photos/game_jam.jpg"], // Rotating slideshow images
     games: [
         { title: "The Last of Us Part II", image: "/games/tlou2.jpg" },
         { title: "The Legend of Zelda: Breath of the Wild", image: "/games/botw.jpg" },
