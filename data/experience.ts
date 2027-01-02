@@ -6,7 +6,7 @@ export const experience: Experience[] = [
         type: "Teaching",
         role: "Teaching Assistant",
         place: "CS1110 @ Cornell University; Ithaca, NY",
-        detail: "Recently promoted to Message Board Lead. Currently responsible for managing the course message board, ensuring timely responses, and facilitating student discussions, grading assignments, and assisting students in lab sections."
+        detail: "Recently promoted to Message Board Lead. I manage the course message board and make sure questions get timely responses. I also facilitate discussions, grade assignments and help students in lab sections."
     },
     {
         dates: "August 2026 to Present",
@@ -18,7 +18,7 @@ export const experience: Experience[] = [
     {
         dates: "May 2026 to June 2026",
         type: "Research",
-        role: "LabAssistant",
+        role: "Lab Assistant",
         place: "Biology Lab @ Shepherd University; Shepherdstown, WV",
         detail: "Assisted in the Biology Lab at Shepherd University, supporting research activities and digitizing lab operations."
     },

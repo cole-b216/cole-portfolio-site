@@ -54,7 +54,7 @@ export const projects: Project[] = [
     media: "/projects/cumulo-climb.png",
     summary:
       "Cumulo-Climb is a 2D infinite platformer about climbing across unique clouds while avoiding hazards. I worked on gameplay programming.",
-    team: "DGA Summer Project, 8-people in 1 month spring",
+    team: "DGA Summer Project, 8-people; 1 month sprint",
     tools: ["Unity Engine", "C#"],
     links: {"Play Now!": "https://dgacornell.itch.io/cumulo-climb"},
     highlights: [],
@@ -90,7 +90,7 @@ export const projects: Project[] = [
     summary:
       "A Java application that lets users cut and manage digital content, using sorting algorithms to organize it.",
     team: "Partner Project",
-    tools: ["Java", "SwingWorker", "Dijkstra Algorithm"],
+    tools: ["Java", "SwingWorker", "Dijkstra's Algorithm"],
     links: {},
     highlights: [],
   },
